@@ -4,69 +4,69 @@
         "nome":"Morango",
         "descricao": "Bandeja de Morango com 24un",
         "preco": 20.0,
-        "Imagem": "../Imagem/morango.jpeg"
+        "imagem": "../Imagem/morango.jpeg"
     },
     {
         "id": 2,
         "nome":"Laranja",
         "descricao": "Saco de laranja com 12 un",
         "preco": 13.50,
-        "Imagem": "../Imagem/laranja.jpeg"
+        "imagem": "../Imagem/laranja.jpeg"
     },
     {
         "id": 3,
         "nome": "Jabuticaba",
         "descricao": "Saco de Jabuticaba",
         "preco": 20.0,
-        "Imagem": "../Imagem/jabuticaba.jpeg"
+        "imagem": "../Imagem/jabuticaba.jpeg"
     },
     {
         "id": 4,
         "nome": "Manga",
         "descricao": "Unidade de Manga Palmer",
         "preco": 6.0,
-        "Imagem": "../Imagem/manga.jpeg"
+        "imagem": "../Imagem/manga.jpg"
     },
     {
         "id": 5,
         "nome": "Uva",
         "descricao": "Bandeja de Uva sem semente 500g",
         "preco": 15.0,
-        "Imagem": "../Imagem/uva.jpeg"
+        "imagem": "../Imagem/uva.jpg"
     },
     {
         "id": 6,
         "nome": "Banana",
         "descricao": "Cacho de Banana Nanica",
         "preco": 8.0,
-        "Imagem": "../Imagem/banana.jpeg"
+        "imagem": "../Imagem/banana.jpg"
     },
     {
         "id": 7,
         "nome": "Melancia",
         "descricao": "Fatias de Melancia - 1kg",
         "preco": 10.0,
-        "Imagem": "../Imagem/melancia.jpeg"
+        "imagem": "../Imagem/melancia.jpg"
     },
     {
         "id": 8,
         "nome": "Abacaxi",
         "descricao": "Abacaxi Pérola unidade",
         "preco": 12.0,
-        "Imagem": "../Imagem/abacaxi.jpeg"
+        "imagem": "../Imagem/abacaxi.jpg"
     },
     {
         "id": 9,
         "nome": "Kiwi",
         "descricao": "Bandeja com 4 Kiwis",
         "preco": 14.0,
-        "Imagem": "../Imagem/kiwi.jpeg"
+        "imagem": "../Imagem/kiwi.jpg"
     },
     {
         "id": 10,
         "nome": "Pêssego",
         "descricao": "Bandeja de Pêssego nacional",
         "preco": 16.0,
-        "Imagem": "../Imagem/pessego.jpeg"
+        "imagem": "../Imagem/pessego.jpg"
     }
 ]

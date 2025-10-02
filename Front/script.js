@@ -1,3 +1,37 @@
 const resultsDiv = document.getElementById("results")
 
-console.log(resultsDiv)
+async function fetchFruits(){
+    resultsDiv.innerHTML = "<p>Carregando...</p>"
+
+
+    try {
+        const response = await fetch('../Dados/data.json')
+        const data = await response.json()
+        // console.log(data)
+
+        if(data.error){
+            resultsDiv.innerHTML = "<p>Erro ao buscar produtos</p>"
+            return    
+        }
+        resultsDiv.innerHTML = ''
+
+        data.forEach(fruits => {
+            const card = document.createElement("div")
+            card.className = "card"
+            card.innerHTML = `
+                <img class="img" src="${fruits.imagem}" alt="${fruits.nome}"
+                <h2>${fruits.nome}</h2>
+                <h3>${fruits.descricao}</h3>
+                <p>$${fruits.preco.toFixed(2)}</p>
+            `        
+
+            resultsDiv.appendChild(card)
+        });
+
+    } catch (error) {
+        resultsDiv.innerHTML = "<p>Erro ao buscar produtos</p>"
+    }
+
+}
+
+fetchFruits()
